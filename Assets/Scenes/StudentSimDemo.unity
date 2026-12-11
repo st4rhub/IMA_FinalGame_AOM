@@ -3813,10 +3813,10 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: -239.53
+          x: -302
           y: -209.13
-          width: 833.25
-          height: 513.85
+          width: 895.05
+          height: 535.85
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -3860,6 +3860,7 @@ MonoBehaviour:
           - rid: 7217411574108259153
           - rid: 7217411575452008669
           - rid: 7217411575452008885
+          - rid: 5668923893685158092
           Expanded: 1
           Locked: 0
           _editorOnlyList:
@@ -3875,6 +3876,7 @@ MonoBehaviour:
             - rid: 1533692903956939057
             - rid: 189612341964046971
             - rid: 189612341964046972
+            - rid: 5668923893685158093
             _locked: 0
         _loopCountLimit: 0
         _resetVariables: 0
@@ -3909,10 +3911,10 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: -1.33
+          x: -1
           y: 2
-          width: 833.25
-          height: 489.85
+          width: 895.05
+          height: 511.85
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -3930,6 +3932,7 @@ MonoBehaviour:
         - rid: 7217411574108258661
         - rid: 7217411574108258992
         - rid: 7217411574108259009
+        - rid: 5668923893685158096
         _transitions: []
         _startState:
           rid: 189612341964046974
@@ -4011,10 +4014,10 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 197.57
+          x: 259.71
           y: 55
-          width: 158.67
-          height: 88
+          width: 158
+          height: 110
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -4031,6 +4034,7 @@ MonoBehaviour:
           - rid: 189612341964046976
           - rid: 1533692903956938989
           - rid: 1533692903956939051
+          - rid: 5668923893685158086
           Expanded: 1
           _editorOnlyList:
             _items:
@@ -4038,6 +4042,7 @@ MonoBehaviour:
             - rid: 189612341964046979
             - rid: 1533692903956938990
             - rid: 1533692903956939052
+            - rid: 5668923893685158087
             _locked: 0
         _transitions:
         - _name: FINISHED
@@ -4051,7 +4056,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -4115,7 +4120,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: eb64cfdef97454547809b066c49a136b, type: 3}
+          _icon: {fileID: 2800000, guid: 722874c236df80340914692a2a857569, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -4134,6 +4139,38 @@ MonoBehaviour:
           _skipActiveState: 0
           _linkStyle: 0
           _linkRoute: 2
+          _linkEnd: 0
+          _attachToTarget: 0
+        - _name: Empty
+          _guid:
+            _value0: 7877116474944917336
+            _value1: 7857299779109252114
+          _description: 
+          _position:
+            serializedVersion: 2
+            x: 0
+            y: 0
+            width: 0
+            height: 0
+          _icon: {fileID: 0}
+          _color:
+            serializedVersion: 2
+            rgba: 4286085240
+          IsLocked: 0
+          _fitContents: 1
+          _attachedNodeIds: []
+          _attachedNodes: []
+          _event:
+            rid: 5668923893685158092
+          _eventDataGetter:
+            rid: -2
+          _eventSentByGetter:
+            rid: -2
+          _toState:
+            rid: 5668923893685158096
+          _skipActiveState: 0
+          _linkStyle: 0
+          _linkRoute: 0
           _linkEnd: 0
           _attachToTarget: 0
         _isEndState: 0
@@ -4224,7 +4261,7 @@ MonoBehaviour:
         ShowDebugInfo: 0
         TrueEvent:
           _event:
-            rid: 1533692903956939056
+            rid: 5668923893685158092
           _eventDataSetter:
             rid: -2
         FalseEvent:
@@ -4244,7 +4281,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 0.5
+          _value: 0
           _isConstant: 1
     - rid: 1533692903956939052
       type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
@@ -4280,9 +4317,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 163.57
-          y: 223.2
-          width: 192.67
+          x: 225.71
+          y: 245.2
+          width: 192
           height: 66
         _icon: {fileID: 0}
         _color:
@@ -4451,9 +4488,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 65.42
-          y: 333.2
-          width: 170.67
+          x: 127.56
+          y: 355.2
+          width: 170
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -4483,7 +4520,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -4516,9 +4553,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 186.9
-          y: 410.85
-          width: 146
+          x: 249.04
+          y: 432.85
+          width: 145
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -4548,7 +4585,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -4623,6 +4660,122 @@ MonoBehaviour:
         _action:
           rid: 1533692903956939603
         _fullTypeName: HutongGames.PlayMaker.Actions.UI.GraphicSetColor
+    - rid: 5668923893685158086
+      type: {class: CheckFloatLessThanOrEqual, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        TrueEvent:
+          _event:
+            rid: 1533692903956939056
+          _eventDataSetter:
+            rid: -2
+        FalseEvent:
+          _event:
+            rid: -2
+          _eventDataSetter:
+            rid: -2
+        StoreResult:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+        Float:
+          _variable:
+            rid: 189612341964046966
+          _isWriteOnly: 0
+        LessThanOrEqual:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0.5
+          _isConstant: 1
+    - rid: 5668923893685158087
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5668923893685158086
+        _fullTypeName: HutongGames.PlayMaker.Actions.CheckFloatLessThanOrEqual
+    - rid: 5668923893685158092
+      type: {class: LocalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _type: 1
+        _name: Empty
+        _data:
+          rid: -2
+        _description: 
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+    - rid: 5668923893685158093
+      type: {class: EventItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _baseEvent:
+          rid: 5668923893685158092
+        _expanded: 0
+    - rid: 5668923893685158096
+      type: {class: StateNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
+      data:
+        _name: Lose
+        _guid:
+          _value0: 12471999539864649762
+          _value1: 6885166075567091373
+        _description: 
+        _position:
+          serializedVersion: 2
+          x: 35
+          y: 77.13
+          width: 99
+          height: 22
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+        IsLocked: 0
+        _fitContents: 1
+        _attachedNodeIds: []
+        _attachedNodes: []
+        _actionList:
+          _list:
+          - rid: 5668923893685158103
+          Expanded: 1
+          _editorOnlyList:
+            _items:
+            - rid: 5668923893685158104
+            _locked: 0
+        _transitions: []
+        _isEndState: 0
+        _isBreakpoint: 0
+    - rid: 5668923893685158103
+      type: {class: SceneManagerLoadSceneByName__Parameters, ns: HutongGames.PlayMaker.Actions.SceneManagement, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        _sceneName:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: Lose_Bladder
+          _isConstant: 1
+        _parameters:
+          m_LoadSceneMode: 0
+          m_LocalPhysicsMode: 0
+        _result:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+    - rid: 5668923893685158104
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5668923893685158103
+        _fullTypeName: HutongGames.PlayMaker.Actions.SceneManagement.SceneManagerLoadSceneByName__Parameters
     - rid: 7217411574108258656
       type: {class: GlobalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
       data:
@@ -4653,9 +4806,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 506.58
+          x: 568.72
           y: 99
-          width: 132
+          width: 131
           height: 66
         _icon: {fileID: 0}
         _color:
@@ -4837,9 +4990,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 648.73
-          y: 256.2
-          width: 141.33
+          x: 710.87
+          y: 278.2
+          width: 141
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -4869,7 +5022,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -4926,9 +5079,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 475.87
-          y: 289.2
-          width: 141.33
+          x: 538.01
+          y: 311.2
+          width: 141
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -4958,7 +5111,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -8317,10 +8470,10 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: -239.53
+          x: -257.63
           y: -209.13
-          width: 833.25
-          height: 512.84
+          width: 850.68
+          height: 534.84
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -8362,10 +8515,12 @@ MonoBehaviour:
           - rid: 7217411574108258982
           - rid: 7217411574108258987
           - rid: 7217411574108259153
+          - rid: 5668923882592011008
           Expanded: 1
           Locked: 0
           _editorOnlyList:
             _items:
+            - rid: 5668923882592011009
             - rid: 7217411574108259154
             - rid: 7217411574108258988
             - rid: 7217411574108258983
@@ -8409,10 +8564,10 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: -1.33
+          x: -1
           y: 2
-          width: 833.25
-          height: 488.84
+          width: 850.68
+          height: 510.84
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -8430,6 +8585,7 @@ MonoBehaviour:
         - rid: 7217411574108258661
         - rid: 7217411574108258992
         - rid: 7217411574108259009
+        - rid: 5668923882592011084
         _transitions: []
         _startState:
           rid: 189612341964046974
@@ -8511,10 +8667,10 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 197.57
+          x: 215.34
           y: 55
-          width: 158.67
-          height: 88
+          width: 158
+          height: 110
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -8530,6 +8686,7 @@ MonoBehaviour:
           - rid: 189612341964046975
           - rid: 189612341964046976
           - rid: 1533692903956938989
+          - rid: 5668923882592011076
           - rid: 1533692903956939051
           Expanded: 1
           _editorOnlyList:
@@ -8537,6 +8694,7 @@ MonoBehaviour:
             - rid: 189612341964046978
             - rid: 189612341964046979
             - rid: 1533692903956938990
+            - rid: 5668923882592011077
             - rid: 1533692903956939052
             _locked: 0
         _transitions:
@@ -8551,7 +8709,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -8615,7 +8773,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: eb64cfdef97454547809b066c49a136b, type: 3}
+          _icon: {fileID: 2800000, guid: 722874c236df80340914692a2a857569, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -8634,6 +8792,38 @@ MonoBehaviour:
           _skipActiveState: 0
           _linkStyle: 0
           _linkRoute: 2
+          _linkEnd: 0
+          _attachToTarget: 0
+        - _name: Empty
+          _guid:
+            _value0: 11145757128068169510
+            _value1: 6182909703835656335
+          _description: 
+          _position:
+            serializedVersion: 2
+            x: 0
+            y: 0
+            width: 0
+            height: 0
+          _icon: {fileID: 0}
+          _color:
+            serializedVersion: 2
+            rgba: 4286085240
+          IsLocked: 0
+          _fitContents: 1
+          _attachedNodeIds: []
+          _attachedNodes: []
+          _event:
+            rid: 5668923882592011008
+          _eventDataGetter:
+            rid: -2
+          _eventSentByGetter:
+            rid: -2
+          _toState:
+            rid: 5668923882592011084
+          _skipActiveState: 0
+          _linkStyle: 0
+          _linkRoute: 3
           _linkEnd: 0
           _attachToTarget: 0
         _isEndState: 0
@@ -8780,9 +8970,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 163.57
-          y: 223.2
-          width: 192.67
+          x: 181.34
+          y: 245.2
+          width: 192
           height: 66
         _icon: {fileID: 0}
         _color:
@@ -8951,9 +9141,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 65.42
-          y: 333.2
-          width: 170.67
+          x: 83.19
+          y: 355.2
+          width: 170
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -8983,7 +9173,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -9016,9 +9206,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 186.9
-          y: 409.84
-          width: 146
+          x: 204.67
+          y: 431.84
+          width: 145
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -9048,7 +9238,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -9123,6 +9313,122 @@ MonoBehaviour:
         _action:
           rid: 1533692903956939603
         _fullTypeName: HutongGames.PlayMaker.Actions.UI.GraphicSetColor
+    - rid: 5668923882592011008
+      type: {class: LocalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _type: 1
+        _name: Empty
+        _data:
+          rid: -2
+        _description: 
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+    - rid: 5668923882592011009
+      type: {class: EventItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _baseEvent:
+          rid: 5668923882592011008
+        _expanded: 0
+    - rid: 5668923882592011076
+      type: {class: CheckFloatLessThanOrEqual, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        TrueEvent:
+          _event:
+            rid: 5668923882592011008
+          _eventDataSetter:
+            rid: -2
+        FalseEvent:
+          _event:
+            rid: -2
+          _eventDataSetter:
+            rid: -2
+        StoreResult:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+        Float:
+          _variable:
+            rid: 189612341964046966
+          _isWriteOnly: 0
+        LessThanOrEqual:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0
+          _isConstant: 1
+    - rid: 5668923882592011077
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5668923882592011076
+        _fullTypeName: HutongGames.PlayMaker.Actions.CheckFloatLessThanOrEqual
+    - rid: 5668923882592011084
+      type: {class: StateNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
+      data:
+        _name: Lose
+        _guid:
+          _value0: 5003671242621171882
+          _value1: 6151262352546972036
+        _description: 
+        _position:
+          serializedVersion: 2
+          x: 35
+          y: 137.63
+          width: 99
+          height: 22
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+        IsLocked: 0
+        _fitContents: 1
+        _attachedNodeIds: []
+        _attachedNodes: []
+        _actionList:
+          _list:
+          - rid: 5668923882592011117
+          Expanded: 1
+          _editorOnlyList:
+            _items:
+            - rid: 5668923882592011118
+            _locked: 0
+        _transitions: []
+        _isEndState: 0
+        _isBreakpoint: 0
+    - rid: 5668923882592011117
+      type: {class: SceneManagerLoadSceneByName__Parameters, ns: HutongGames.PlayMaker.Actions.SceneManagement, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        _sceneName:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: Lose_Hunger
+          _isConstant: 1
+        _parameters:
+          m_LoadSceneMode: 0
+          m_LocalPhysicsMode: 0
+        _result:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+    - rid: 5668923882592011118
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5668923882592011117
+        _fullTypeName: HutongGames.PlayMaker.Actions.SceneManagement.SceneManagerLoadSceneByName__Parameters
     - rid: 7217411574108258656
       type: {class: GlobalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
       data:
@@ -9153,9 +9459,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 506.58
+          x: 524.35
           y: 99
-          width: 132
+          width: 131
           height: 66
         _icon: {fileID: 0}
         _color:
@@ -9337,9 +9643,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 648.73
-          y: 256.2
-          width: 141.33
+          x: 666.5
+          y: 278.2
+          width: 141
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -9369,7 +9675,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -9426,9 +9732,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 475.87
-          y: 289.2
-          width: 141.33
+          x: 493.64
+          y: 311.2
+          width: 141
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -9458,7 +9764,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -11915,10 +12221,10 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: -239.53
+          x: -317
           y: -209.13
-          width: 833.25
-          height: 513.85
+          width: 910.05
+          height: 535.85
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -11961,6 +12267,7 @@ MonoBehaviour:
           - rid: 7217411574108258987
           - rid: 7217411574108259153
           - rid: 7217411575452008669
+          - rid: 5668923882592011201
           Expanded: 1
           Locked: 0
           _editorOnlyList:
@@ -11975,6 +12282,7 @@ MonoBehaviour:
             - rid: 1533692903956939057
             - rid: 189612341964046971
             - rid: 189612341964046972
+            - rid: 5668923882592011202
             _locked: 0
         _loopCountLimit: 0
         _resetVariables: 0
@@ -12009,10 +12317,10 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: -1.33
+          x: -1
           y: 2
-          width: 833.25
-          height: 489.85
+          width: 910.05
+          height: 511.85
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -12030,6 +12338,7 @@ MonoBehaviour:
         - rid: 7217411574108258661
         - rid: 7217411574108258992
         - rid: 7217411574108259009
+        - rid: 5668923893685157901
         _transitions: []
         _startState:
           rid: 189612341964046974
@@ -12111,10 +12420,10 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 197.57
+          x: 274.71
           y: 55
-          width: 158.67
-          height: 88
+          width: 158
+          height: 110
         _icon: {fileID: 0}
         _color:
           serializedVersion: 2
@@ -12131,6 +12440,7 @@ MonoBehaviour:
           - rid: 189612341964046976
           - rid: 1533692903956938989
           - rid: 1533692903956939051
+          - rid: 5668923893685157893
           Expanded: 1
           _editorOnlyList:
             _items:
@@ -12138,6 +12448,7 @@ MonoBehaviour:
             - rid: 189612341964046979
             - rid: 1533692903956938990
             - rid: 1533692903956939052
+            - rid: 5668923893685157894
             _locked: 0
         _transitions:
         - _name: FINISHED
@@ -12151,7 +12462,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -12215,7 +12526,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: eb64cfdef97454547809b066c49a136b, type: 3}
+          _icon: {fileID: 2800000, guid: 722874c236df80340914692a2a857569, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -12234,6 +12545,38 @@ MonoBehaviour:
           _skipActiveState: 0
           _linkStyle: 0
           _linkRoute: 2
+          _linkEnd: 0
+          _attachToTarget: 0
+        - _name: Empty
+          _guid:
+            _value0: 10009637592544594953
+            _value1: 16821575386319785261
+          _description: 
+          _position:
+            serializedVersion: 2
+            x: 0
+            y: 0
+            width: 0
+            height: 0
+          _icon: {fileID: 0}
+          _color:
+            serializedVersion: 2
+            rgba: 4286085240
+          IsLocked: 0
+          _fitContents: 1
+          _attachedNodeIds: []
+          _attachedNodes: []
+          _event:
+            rid: 5668923882592011201
+          _eventDataGetter:
+            rid: -2
+          _eventSentByGetter:
+            rid: -2
+          _toState:
+            rid: 5668923893685157901
+          _skipActiveState: 0
+          _linkStyle: 0
+          _linkRoute: 0
           _linkEnd: 0
           _attachToTarget: 0
         _isEndState: 0
@@ -12324,7 +12667,7 @@ MonoBehaviour:
         ShowDebugInfo: 0
         TrueEvent:
           _event:
-            rid: 1533692903956939056
+            rid: 5668923882592011201
           _eventDataSetter:
             rid: -2
         FalseEvent:
@@ -12344,7 +12687,7 @@ MonoBehaviour:
           _variable:
             rid: -2
           _isWriteOnly: 0
-          _value: 0.5
+          _value: 0
           _isConstant: 1
     - rid: 1533692903956939052
       type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
@@ -12380,9 +12723,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 163.57
-          y: 223.2
-          width: 192.67
+          x: 240.71
+          y: 245.2
+          width: 192
           height: 66
         _icon: {fileID: 0}
         _color:
@@ -12551,9 +12894,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 65.42
-          y: 333.2
-          width: 170.67
+          x: 142.56
+          y: 355.2
+          width: 170
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -12583,7 +12926,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -12616,9 +12959,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 186.9
-          y: 410.85
-          width: 146
+          x: 264.04
+          y: 432.85
+          width: 145
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -12648,7 +12991,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -12723,6 +13066,122 @@ MonoBehaviour:
         _action:
           rid: 1533692903956939603
         _fullTypeName: HutongGames.PlayMaker.Actions.UI.GraphicSetColor
+    - rid: 5668923882592011201
+      type: {class: LocalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _type: 1
+        _name: Empty
+        _data:
+          rid: -2
+        _description: 
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+    - rid: 5668923882592011202
+      type: {class: EventItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _baseEvent:
+          rid: 5668923882592011201
+        _expanded: 0
+    - rid: 5668923893685157893
+      type: {class: CheckFloatLessThanOrEqual, ns: HutongGames.PlayMaker.Actions, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        TrueEvent:
+          _event:
+            rid: 1533692903956939056
+          _eventDataSetter:
+            rid: -2
+        FalseEvent:
+          _event:
+            rid: -2
+          _eventDataSetter:
+            rid: -2
+        StoreResult:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+        Float:
+          _variable:
+            rid: 189612341964046966
+          _isWriteOnly: 0
+        LessThanOrEqual:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: 0.5
+          _isConstant: 1
+    - rid: 5668923893685157894
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5668923893685157893
+        _fullTypeName: HutongGames.PlayMaker.Actions.CheckFloatLessThanOrEqual
+    - rid: 5668923893685157901
+      type: {class: StateNode, ns: HutongGames.PlayMaker.FSM, asm: PlayMaker.Runtime}
+      data:
+        _name: Lose
+        _guid:
+          _value0: 16335219880417251123
+          _value1: 11721835853377122199
+        _description: 
+        _position:
+          serializedVersion: 2
+          x: 35
+          y: 83.13
+          width: 99
+          height: 22
+        _icon: {fileID: 0}
+        _color:
+          serializedVersion: 2
+          rgba: 4286085240
+        IsLocked: 0
+        _fitContents: 1
+        _attachedNodeIds: []
+        _attachedNodes: []
+        _actionList:
+          _list:
+          - rid: 5668923893685157979
+          Expanded: 1
+          _editorOnlyList:
+            _items:
+            - rid: 5668923893685157980
+            _locked: 0
+        _transitions: []
+        _isEndState: 0
+        _isBreakpoint: 0
+    - rid: 5668923893685157979
+      type: {class: SceneManagerLoadSceneByName__Parameters, ns: HutongGames.PlayMaker.Actions.SceneManagement, asm: HutongGames.PlayMaker}
+      data:
+        IsEnabled: 1
+        UpdateMode: 2
+        _expanded: 1
+        _customName: 
+        ShowDebugInfo: 0
+        _sceneName:
+          _variable:
+            rid: -2
+          _isWriteOnly: 0
+          _value: Lose_Fun
+          _isConstant: 1
+        _parameters:
+          m_LoadSceneMode: 0
+          m_LocalPhysicsMode: 0
+        _result:
+          _variable:
+            rid: -2
+          _isWriteOnly: 1
+    - rid: 5668923893685157980
+      type: {class: ActionItem, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
+      data:
+        _action:
+          rid: 5668923893685157979
+        _fullTypeName: HutongGames.PlayMaker.Actions.SceneManagement.SceneManagerLoadSceneByName__Parameters
     - rid: 7217411574108258656
       type: {class: GlobalEvent, ns: HutongGames.PlayMaker, asm: PlayMaker.Runtime}
       data:
@@ -12753,9 +13212,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 506.58
+          x: 583.72
           y: 99
-          width: 132
+          width: 131
           height: 66
         _icon: {fileID: 0}
         _color:
@@ -12937,9 +13396,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 648.73
-          y: 256.2
-          width: 141.33
+          x: 725.87
+          y: 278.2
+          width: 141
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -12969,7 +13428,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
@@ -13026,9 +13485,9 @@ MonoBehaviour:
         _description: 
         _position:
           serializedVersion: 2
-          x: 475.87
-          y: 289.2
-          width: 141.33
+          x: 553.01
+          y: 311.2
+          width: 141
           height: 44
         _icon: {fileID: 0}
         _color:
@@ -13058,7 +13517,7 @@ MonoBehaviour:
             y: 0
             width: 0
             height: 0
-          _icon: {fileID: 2800000, guid: 564d660def1c0b64fa11e769aff93bad, type: 3}
+          _icon: {fileID: 2800000, guid: a342d18175ac43a4792e462802d503b5, type: 3}
           _color:
             serializedVersion: 2
             rgba: 4286085240
