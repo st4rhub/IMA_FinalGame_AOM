@@ -246,7 +246,31 @@ EditorBuildSettings:
     path: Assets/IMA_Game/Stations/Game_11_A_car_to_drive.unity
     guid: d9bf9f3a1c6d1574c82502a6dd7d4441
   - enabled: 1
+    path: Assets/Scenes/Annika/Title.unity
+    guid: 6b43a7d0587a0470bb902631647d7b7c
+  - enabled: 1
     path: Assets/Scenes/StudentSimDemo.unity
     guid: d4f16548c8a9583458593daea1117726
+  - enabled: 1
+    path: Assets/Scenes/Annika/Win.unity
+    guid: 21bd27d31dd2f48969404c6406ff482f
+  - enabled: 1
+    path: Assets/Scenes/Annika/Lose_Hunger.unity
+    guid: 82431112fab2349738f66b310c4f7196
+  - enabled: 1
+    path: Assets/Scenes/Annika/Lose_Fun.unity
+    guid: 9c9930dfcf5c445c2a9972e18ddafee2
+  - enabled: 1
+    path: Assets/Scenes/Annika/Lose_Cat.unity
+    guid: f5a80f0b64ce34b46bb128ce968ee726
+  - enabled: 1
+    path: Assets/Scenes/Annika/Lose_Bladder.unity
+    guid: 20adb8c6e9db749428bc2ae32d964e36
+  - enabled: 1
+    path: Assets/Scenes/Annika/Lose_Assignment.unity
+    guid: 4f4e193d4b08e49039006092e78e92bf
+  - enabled: 1
+    path: Assets/Scenes/Annika/Credits.unity
+    guid: aa02811d7e60b42fbb483501e67bc2f5
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
